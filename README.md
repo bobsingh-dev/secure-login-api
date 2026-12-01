@@ -108,6 +108,6 @@ and incorrect issuers.
 
 ## Author
 
-Robert Singh
+Bob Singh
 
 GitHub: https://github.com/bobsingh-dev
