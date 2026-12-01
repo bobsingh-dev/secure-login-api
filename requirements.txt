@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+authlib
+httpx
+PyJWT[crypto]
+itsdangerous
+python-dotenv
+pytest
